@@ -1,0 +1,62 @@
+﻿<Window
+    x:Class="WPFColors12A.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:WPFColors12A"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid Margin="20" ShowGridLines="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <TextBlock
+            Grid.Row="0"
+            Margin="0,0,0,10"
+            FontSize="28"
+            FontWeight="ExtraBold">
+            Egyszerű színmegadások
+        </TextBlock>
+        <StackPanel
+            Grid.Row="0"
+            Margin="0,0,0,20"
+            HorizontalAlignment="Center"
+            Orientation="Horizontal">
+            <Rectangle
+                Width="100"
+                Height="100"
+                Margin="10"
+                Fill="Blue"
+                ToolTip="Hivatkozás a szín nevével" />
+            <Rectangle
+                Width="100"
+                Height="100"
+                Margin="10"
+                Fill="#FA0000"
+                ToolTip="hex: Piros #FA0000" />
+            <Rectangle
+                Width="100"
+                Height="100"
+                Margin="10"
+                ToolTip="Megadás ecsettel, sárga szín">
+                <Rectangle.Fill>
+                    <SolidColorBrush Color="Yellow" />
+                </Rectangle.Fill>
+            </Rectangle>
+            <Rectangle
+                x:Name="kod1"
+                Width="100"
+                Height="100"
+                Margin="10" />
+            <Rectangle
+                x:Name="kod2"
+                Width="100"
+                Height="100"
+                Margin="10" />
+        </StackPanel>
+    </Grid>
+</Window>
