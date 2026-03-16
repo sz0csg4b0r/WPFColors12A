@@ -6,8 +6,8 @@
     xmlns:local="clr-namespace:WPFColors12A"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     Title="MainWindow"
-    Width="800"
-    Height="450"
+    Width="1200"
+    Height="800"
     mc:Ignorable="d">
     <Grid Margin="20" ShowGridLines="True">
         <Grid.RowDefinitions>
@@ -16,7 +16,7 @@
         </Grid.RowDefinitions>
         <TextBlock
             Grid.Row="0"
-            Margin="0,0,0,10"
+            Margin="0,0,0,20"
             FontSize="28"
             FontWeight="ExtraBold">
             Egyszerű színmegadások
@@ -58,5 +58,57 @@
                 Height="100"
                 Margin="10" />
         </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" 
+                    HorizontalAlignment="Center">
+            <Rectangle Width="200" Height="200" Margin="10">
+                <Rectangle.Fill>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="Yellow" Offset="0" />
+                        <GradientStop Color="Red" Offset="0.5" />
+                        <GradientStop Color="Blue" Offset="1" />
+                    </LinearGradientBrush>
+                </Rectangle.Fill>
+            </Rectangle>
+            <Rectangle Width="200" Height="200" Margin="10">
+                <Rectangle.Fill>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                        <GradientStop Color="Red" Offset="0" />
+                        <GradientStop Color="Red" Offset="0.3333" />
+                        <GradientStop Color="White" Offset="0.3334" />
+                        <GradientStop Color="White" Offset="0.6666" />
+                        <GradientStop Color="Green" Offset="0.6667" />
+                        <GradientStop Color="Green" Offset="1" />
+                    </LinearGradientBrush>
+                </Rectangle.Fill>
+            </Rectangle>
+            <Ellipse Width="200" Height="200" Margin="10">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.5, 0.5" RadiusX="0.6" RadiusY="0.6">
+                        <GradientStop Color="White" Offset="0"></GradientStop>
+                        <GradientStop Color="DeepSkyBlue" Offset="0.5"></GradientStop>
+                        <GradientStop Color="DarkBlue" Offset="1"></GradientStop>
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+            <Ellipse Width="200" Height="200" Margin="10">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.5, 0.5" RadiusX="0.5" RadiusY="0.5">
+                        <GradientStop Color="Green" Offset="0"></GradientStop>
+                        <GradientStop Color="Green" Offset="0.333"></GradientStop>
+                        <GradientStop Color="White" Offset="0.3334"></GradientStop>
+                        <GradientStop Color="White" Offset="0.666"></GradientStop>
+                        <GradientStop Color="Red" Offset="0.6667"></GradientStop>
+                        <GradientStop Color="Red" Offset="1"></GradientStop>
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+
+
+
+
+
+        </StackPanel>
+        
     </Grid>
 </Window>

@@ -29,15 +29,20 @@ namespace WPFColors12A
 
         private void EgyAtmenetesSzinBeallitas()
         {
+            //színátmenet 45 - balfelső - jobbalsó 
             LinearGradientBrush brush = new LinearGradientBrush();
 
             brush.StartPoint = new Point(0, 0);
             brush.EndPoint = new Point(1, 1);
-            
-            //
 
-            //brush.GradientStops.Add(new GradientStop())
+            brush.GradientStops.Add(new GradientStop(Colors.DarkBlue, 0.0));
+            brush.GradientStops.Add(new GradientStop(Colors.LimeGreen, 1.0));
 
+            kod2.Fill = brush;
+
+            // keret
+            kod2.Stroke = new SolidColorBrush(Colors.Black);
+            kod2.StrokeThickness = 5;
 
 
 
